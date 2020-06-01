@@ -36,4 +36,4 @@
 <!-- la estación -->
 
 
-[1]: http://meteo.qbitacademy.net:8081
+[1]: https://meteo.qbitacademy.net
