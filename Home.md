@@ -2,7 +2,7 @@
 
 <img align="right" width="250" src="images/meteo.jpg">
 
-[Estado actual][1]
+Visita [la web con el estado actual][1]
 
 ### Arquirectura general
 
