@@ -20,5 +20,5 @@ el software desarrollado para la estación.
 
 
 [1]: https://meteo.qbitacademy.net
-[2]: ../Hardware
-[3]: ../Software
+[2]: Hardware
+[3]: Software
