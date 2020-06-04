@@ -1,9 +1,8 @@
 ## meteo qbit Academy
 
+<img align="right" width="250" src="images/meteo.jpg">
+
 [Estado actual][1]
-
-<img align="right" width="100" height="100" src="images/meteo.jpg">
-
 
 ### Arquirectura general
 
