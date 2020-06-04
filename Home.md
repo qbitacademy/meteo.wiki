@@ -15,8 +15,10 @@ componentes utilizados en el proyecto.
 
 ### Software
 
-En la [sección sobre la parte software][2] se explican los servicios y
+En la [sección sobre la parte software][3] se explican los servicios y
 el software desarrollado para la estación.
 
 
 [1]: https://meteo.qbitacademy.net
+[2]: ../Hardware
+[3]: ../Software
