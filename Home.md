@@ -1,6 +1,6 @@
 ## meteo qbit Academy
 
-<img align="right" width="250" src="images/meteo.jpg">
+<a href="images/meteo.jpg"><img align="right" width="250" src="images/meteo.jpg"></a>
 
 Visita [la web con el estado actual][1]
 
